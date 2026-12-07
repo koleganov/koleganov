@@ -1,5 +1,5 @@
 <h3 align="left">
-IT Engineer | Web Developer
+IT Engineer | Software Developer
 </h3>
 
 <p align="left">
@@ -62,29 +62,17 @@ IT Engineer | Web Developer
 
 ---
 
-### 🚀 Основные направления работы
-
-- Разработка и модернизация корпоративных веб-приложений
-- Сопровождение информационных систем учёта персонала,
-  питания и проживания
-- Автоматизация бизнес-процессов и формирования отчётности
-- Оптимизация производительности баз данных
-- Обеспечение стабильности корпоративной IT-инфраструктуры
-- Интеграция программных решений и оборудования
-
----
-
-### 📚 Текущие направления развития
-
-- PostgreSQL и архитектура высоконагруженных баз данных
-- Fullstack Development
-- System Design & Software Architecture
-- DevOps & Infrastructure Automation
-- AI-assisted Software Engineering
-- IT Management
-
----
-
 <p align="center">
 Engineering • Development • Infrastructure • Automation
 </p>
+
+### 💻 Tech Stack
+
+#### Frontend
+[![Frontend](https://skillicons.dev/icons?i=react,ts,js,html,css,sass,tailwind,styledcomponents,vite)](https://skillicons.dev)
+
+#### Backend & Databases
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,dotnet,mysql,postgres)](https://skillicons.dev)
+
+#### Infrastructure & Tools
+[![Tools](https://skillicons.dev/icons?i=windows,cloudflare,git,github,vscode,postman)](https://skillicons.dev)
