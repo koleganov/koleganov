@@ -1,20 +1,90 @@
-<h3 align="left">Information Technology Engineer / Frontend Developer | React | TypeScript</h3>
+<h3 align="left">
+IT Engineer | Web Developer
+</h3>
 
 <p align="left">
-Разрабатываю современные веб-приложения с упором на производительность, масштабируемость и удобство пользователя.
+Разрабатываю и сопровождаю корпоративные информационные системы,
+веб-приложения и IT-инфраструктуру.
+Работаю на стыке разработки, системного администрирования,
+баз данных и автоматизации бизнес-процессов.
 </p>
 
 ---
 
 ### 🧑‍💻 О себе
 
-- 💼 Information Technology Engineer - TOO Munaitelecom / Frontend-разработчик с опытом работы в IT (helpdesk, администрирование, frontend)
-- ⚡ Специализация: React + TypeScript приложения
-- 🔧 Работаю с REST API, архитектурой приложений и оптимизацией UI
+- 💻 Опыт работы в IT с 2020 года
+- ⚡ Разработка веб-приложений на React и TypeScript
+- 🏗️ Проектирование архитектуры информационных систем
+- 🗄️ Администрирование и оптимизация баз данных
+- 🖥️ Администрирование серверной и корпоративной IT-инфраструктуры
+- 🔗 Интеграция информационных систем через REST API
+- 🔐 Информационная безопасность и системы контроля доступа
+- 👥 Управление командой и организация технических процессов
+- 🤖 AI-assisted Development и автоматизация рабочих процессов
 
 ---
 
-### 📫 Связь
+### 🛠️ Технологический стек
 
-- 📍 Aktau, Kazakhstan
-- 💬 Открыт к предложениям и сотрудничеству
+#### Frontend
+- React, TypeScript, JavaScript
+- HTML5, CSS3, SCSS
+- Tailwind CSS, Styled Components
+- Vite, React Router
+
+#### Backend & API
+- Node.js, Express.js
+- REST API, Axios, Fetch API
+- ASP.NET, Razor
+- Интеграция корпоративных информационных систем
+
+#### Databases
+- MariaDB, MySQL
+- PostgreSQL — изучение и проектирование
+- SQL, оптимизация запросов и индексов
+- Репликация и резервное копирование
+- Проектирование структуры баз данных
+
+#### Infrastructure & Administration
+- Windows Server, IIS
+- Active Directory, Microsoft Exchange
+- DNS, SSL/TLS, Cloudflare
+- Git, GitHub
+- ITSM, корпоративные информационные системы
+
+#### Security & Access Control
+- Информационная безопасность
+- Системы контроля и управления доступом (СКУД)
+- Parsec, Hikvision, PERCo
+- Биометрические системы идентификации
+- Интеграция программного и аппаратного обеспечения
+
+---
+
+### 🚀 Основные направления работы
+
+- Разработка и модернизация корпоративных веб-приложений
+- Сопровождение информационных систем учёта персонала,
+  питания и проживания
+- Автоматизация бизнес-процессов и формирования отчётности
+- Оптимизация производительности баз данных
+- Обеспечение стабильности корпоративной IT-инфраструктуры
+- Интеграция программных решений и оборудования
+
+---
+
+### 📚 Текущие направления развития
+
+- PostgreSQL и архитектура высоконагруженных баз данных
+- Fullstack Development
+- System Design & Software Architecture
+- DevOps & Infrastructure Automation
+- AI-assisted Software Engineering
+- IT Management
+
+---
+
+<p align="center">
+Engineering • Development • Infrastructure • Automation
+</p>
