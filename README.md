@@ -65,14 +65,3 @@ IT Engineer | Software Developer
 <p align="center">
 Engineering • Development • Infrastructure • Automation
 </p>
-
-### 💻 Tech Stack
-
-#### Frontend
-[![Frontend](https://skillicons.dev/icons?i=react,ts,js,html,css,sass,tailwind,styledcomponents,vite)](https://skillicons.dev)
-
-#### Backend & Databases
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,dotnet,mysql,postgres)](https://skillicons.dev)
-
-#### Infrastructure & Tools
-[![Tools](https://skillicons.dev/icons?i=windows,cloudflare,git,github,vscode,postman)](https://skillicons.dev)
